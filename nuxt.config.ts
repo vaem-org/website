@@ -63,11 +63,18 @@ export default defineNuxtConfig({
     ],
   },
   studio: {
+    route: '/_studio',
     i18n: {
       defaultLocale: 'nl',
     },
+    repository: {
+      provider: 'github',
+      owner: 'vaem-org',
+      repo: 'website',
+      branch: 'main',
+    },
     auth: {
-      gitlab: {},
+      github: {},
     },
   },
   vuetify: {
