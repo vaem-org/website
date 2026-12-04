@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{E as e,w as t}from"#entry";var n=e({class:[String,Array,Object],style:{type:[String,Array,Object],default:null}},`component`);function r(e){let n=t(`useRender`);n.render=e}var i=e({tag:{type:[String,Object,Function],default:`div`}},`tag`);export{r as n,n as r,i as t};

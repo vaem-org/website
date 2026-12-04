@@ -1,0 +1,1 @@
+import{Ft as e,Pt as t,Qt as n,ln as r,t as i,tn as a}from"#entry";import{a as o}from"./D9lwJYxt.js";var s={},c={class:`doc-prose`};function l(i,s){return n(),e(o,{class:`doc-container`},{default:r(()=>[t(`div`,c,[a(i.$slots,`default`,{},void 0,!0)])]),_:3})}var u=Object.assign(i(s,[[`render`,l],[`__scopeId`,`data-v-9e93ecda`]]),{__name:`RowContainer`});export{u as default};

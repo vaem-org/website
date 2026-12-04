@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{E as e,T as t,vn as n}from"#entry";var r=[null,`default`,`comfortable`,`compact`],i=e({density:{type:String,default:`default`,validator:e=>r.includes(e)}},`density`);function a(e,r=t()){return{densityClasses:n(()=>`${r}--density-${e.density}`)}}export{a as n,i as t};
