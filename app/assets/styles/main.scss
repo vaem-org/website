@@ -1,2 +1,92 @@
-@use "./settings";
-@use "vuetify";
+:root {
+  color-scheme: dark;
+
+  --vaem-bg: #0d0a1a;
+  --vaem-bg-subtle: #120e24;
+  --vaem-surface: #161229;
+  --vaem-surface-elevated: #1f1938;
+  --vaem-border: rgba(255, 255, 255, 0.1);
+  --vaem-border-hover: rgba(255, 90, 205, 0.42);
+  --vaem-text: #f4f2fa;
+  --vaem-text-muted: #b4aec9;
+  --vaem-primary: #e048b8;
+  --vaem-secondary: #08aeea;
+  --vaem-accent: #2af598;
+  --vaem-gold: #fbda61;
+
+  --vaem-gradient-warm: linear-gradient(135deg, #ff5acd 0%, #fbda61 100%);
+  --vaem-gradient-cool: linear-gradient(135deg, #2af598 0%, #08aeea 100%);
+
+  --vaem-font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --vaem-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --vaem-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --vaem-radius-sm: 10px;
+  --vaem-radius-md: 16px;
+  --vaem-radius-lg: 22px;
+}
+
+html {
+  background-color: var(--vaem-bg);
+  color: var(--vaem-text);
+  font-family: var(--vaem-font-body);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--vaem-bg);
+  color: var(--vaem-text);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--vaem-font-display);
+  letter-spacing: -0.025em;
+  color: var(--vaem-text);
+}
+
+code, pre, kbd {
+  font-family: var(--vaem-font-mono);
+}
+
+::selection {
+  background-color: rgba(224, 72, 184, 0.35);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--vaem-secondary);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.vaem-gradient-text {
+  background: var(--vaem-gradient-warm);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.vaem-gradient-text-cool {
+  background: var(--vaem-gradient-cool);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (forced-colors: active) {
+  .vaem-gradient-text,
+  .vaem-gradient-text-cool {
+    background: none;
+    color: CanvasText;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

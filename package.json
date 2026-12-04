@@ -16,24 +16,24 @@
   },
   "devDependencies": {
     "@mdi/js": "^7.4.47",
-    "@nuxt/content": "^3.11.0",
-    "@nuxt/eslint": "^1.13.0",
-    "@nuxt/image": "^2.0.0",
-    "@nuxtjs/google-fonts": "^3.2.0",
-    "eslint": "^9.39.2",
-    "nuxt": "^4.3.0",
-    "nuxt-gtag": "^4.1.0",
-    "nuxt-studio": "^1.2.0",
+    "@nuxt/content": "^3.17.0",
+    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/image": "^2.2.1",
+    "eslint": "^10.16.0",
+    "nuxt": "^4.7.1",
+    "nuxt-studio": "^1.8.2",
     "vite-plugin-vuetify": "^2.1.3",
-    "vue": "^3.5.27",
-    "vue-router": "^4.6.4",
-    "vuetify": "^3.11.8",
-    "vuetify-nuxt-module": "^0.19.3"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1",
+    "vuetify": "^4.3.6",
+    "vuetify-nuxt-module": "^1.0.0-rc.7"
   },
   "dependencies": {
-    "@nuxtjs/seo": "^3.4.0",
-    "better-sqlite3": "^12.6.2",
-    "sass-embedded": "^1.97.3"
+    "@nuxtjs/seo": "^6.1.0",
+    "better-sqlite3": "^13.2.0",
+    "sass-embedded": "^1.108.2"
   },
-  "packageManager": "pnpm@8.15.9+sha512.499434c9d8fdd1a2794ebf4552b3b25c0a633abcee5bb15e7b5de90f32f47b513aca98cd5cfd001c31f0db454bc3804edccd578501e4ca293a6816166bbd9f81"
+  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9"
 }

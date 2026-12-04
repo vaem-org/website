@@ -14,6 +14,8 @@ defineProps({
   },
 })
 
+const uid = useId()
+
 const gradients = [
   ['#ff5acd', '#fbda61'],
   ['#2af598', '#08aeea'],
@@ -29,10 +31,12 @@ const gradients = [
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 395.196 135.945"
+        role="img"
+        aria-label="VAEM"
       >
         <defs>
           <clipPath
-            id="a"
+            :id="`${uid}-a`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -41,19 +45,19 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="b"
+            :id="`${uid}-b`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M63 3843h341v104H63z" />
           </clipPath>
           <clipPath
-            id="c"
+            :id="`${uid}-c`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M63 3844h93v103H63z" />
           </clipPath>
           <clipPath
-            id="d"
+            :id="`${uid}-d`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -62,7 +66,7 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="g"
+            :id="`${uid}-g`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -71,13 +75,13 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="h"
+            :id="`${uid}-h`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M63 3843h341v104H63z" />
           </clipPath>
           <clipPath
-            id="i"
+            :id="`${uid}-i`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -86,25 +90,25 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="j"
+            :id="`${uid}-j`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M63 3843h341v104H63z" />
           </clipPath>
           <clipPath
-            id="k"
+            :id="`${uid}-k`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M310.683 3867.231h49.28v54.785h-49.28z" />
           </clipPath>
           <clipPath
-            id="l"
+            :id="`${uid}-l`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M310 3867h50v56h-50z" />
           </clipPath>
           <clipPath
-            id="m"
+            :id="`${uid}-m`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -113,13 +117,13 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="n"
+            :id="`${uid}-n`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M310 3867h50v56h-50z" />
           </clipPath>
           <clipPath
-            id="o"
+            :id="`${uid}-o`"
             clipPathUnits="userSpaceOnUse"
           >
             <path
@@ -128,7 +132,7 @@ const gradients = [
             />
           </clipPath>
           <clipPath
-            id="p"
+            :id="`${uid}-p`"
             clipPathUnits="userSpaceOnUse"
           >
             <path d="M63 3843h341v104H63z" />
@@ -136,8 +140,8 @@ const gradients = [
 
           <linearGradient
             v-for="(colors, i) of gradients"
-            :id="`gradient${i+1}_1`"
-            :key="`gradient1_${i+1}`"
+            :id="`${uid}-gradient${i + 1}_1`"
+            :key="`gradient1_${i + 1}`"
             x1="0"
             y1="0"
             x2="0"
@@ -156,8 +160,8 @@ const gradients = [
           </linearGradient>
           <linearGradient
             v-for="(colors, i) of gradients"
-            :id="`gradient${i+1}_2`"
-            :key="`gradient2_${i+1}`"
+            :id="`${uid}-gradient${i + 1}_2`"
+            :key="`gradient2_${i + 1}`"
             x1="92.256"
             y1="0"
             x2="0"
@@ -176,29 +180,29 @@ const gradients = [
           </linearGradient>
         </defs>
         <g
-          clip-path="url(#a)"
+          :clip-path="`url(#${uid}-a)`"
           transform="matrix(1.33333 0 0 -1.33333 -84.755 5262.002)"
         >
-          <g clip-path="url(#b)">
-            <g clip-path="url(#c)">
-              <g clip-path="url(#d)">
+          <g :clip-path="`url(#${uid}-b)`">
+            <g :clip-path="`url(#${uid}-c)`">
+              <g :clip-path="`url(#${uid}-d)`">
                 <path
                   d="M63 3844h93v103H63z"
-                  :fill="`url(#gradient${colorScheme+1}_1)`"
+                  :fill="`url(#${uid}-gradient${colorScheme + 1}_1)`"
                 />
                 <path
                   d="M63 3844h93v103H63z"
-                  :fill="`url(#gradient${colorScheme+1}_2)`"
+                  :fill="`url(#${uid}-gradient${colorScheme + 1}_2)`"
                 />
               </g>
             </g>
           </g>
         </g>
         <g
-          clip-path="url(#g)"
+          :clip-path="`url(#${uid}-g)`"
           transform="matrix(1.33333 0 0 -1.33333 -84.755 5262.002)"
         >
-          <g clip-path="url(#h)">
+          <g :clip-path="`url(#${uid}-h)`">
             <path
               d="M170.2 3862.231h59.284v64.785H170.2z"
               :fill="textColor"
@@ -206,10 +210,10 @@ const gradients = [
           </g>
         </g>
         <g
-          clip-path="url(#i)"
+          :clip-path="`url(#${uid}-i)`"
           transform="matrix(1.33333 0 0 -1.33333 -84.755 5262.002)"
         >
-          <g clip-path="url(#j)">
+          <g :clip-path="`url(#${uid}-j)`">
             <path
               d="M210.721 3862.231h59.283v64.782h-59.283z"
               :fill="textColor"
@@ -217,12 +221,12 @@ const gradients = [
           </g>
         </g>
         <g
-          clip-path="url(#k)"
+          :clip-path="`url(#${uid}-k)`"
           transform="matrix(1.33333 0 0 -1.33333 -84.755 5262.002)"
         >
-          <g clip-path="url(#l)">
-            <g clip-path="url(#m)">
-              <g clip-path="url(#n)">
+          <g :clip-path="`url(#${uid}-l)`">
+            <g :clip-path="`url(#${uid}-m)`">
+              <g :clip-path="`url(#${uid}-n)`">
                 <path
                   d="M305.683 3862.231h59.28v64.785h-59.28z"
                   :fill="textColor"
@@ -232,10 +236,10 @@ const gradients = [
           </g>
         </g>
         <g
-          clip-path="url(#o)"
+          :clip-path="`url(#${uid}-o)`"
           transform="matrix(1.33333 0 0 -1.33333 -84.755 5262.002)"
         >
-          <g clip-path="url(#p)">
+          <g :clip-path="`url(#${uid}-p)`">
             <path
               d="M264.761 3862.231H310.3v64.782H264.76z"
               :fill="textColor"
@@ -248,6 +252,10 @@ const gradients = [
 </template>
 
 <style scoped lang="scss">
+.c-logo {
+  display: block;
+}
+
 .responsive {
   position: relative;
   padding-top: calc(135.945 / 395.196 * 100%);

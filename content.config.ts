@@ -7,11 +7,13 @@ export default defineContentConfig({
       type: 'page',
       schema: z.object({
         title: z.string().nonempty(),
-        description: z.string().nonempty(),
+        description: z.string().optional(),
         hero: z.object({
           src: z.string().nonempty(),
           text: z.string().nonempty(),
-        }),
+          subtitle: z.string().optional(),
+          badge: z.string().optional(),
+        }).optional(),
       }),
     }),
   },
